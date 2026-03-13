@@ -1,0 +1,1 @@
+from web_farm.src.core.config import cfg

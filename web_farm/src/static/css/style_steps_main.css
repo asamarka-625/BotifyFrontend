@@ -1,0 +1,104 @@
+.body_steps {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin: 2rem 0;
+	gap: 1.5rem;
+}
+
+.step_create {
+	width: 15rem; 
+    height: 10rem; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+	flex-direction: column;
+    border: 2px solid;
+	border-radius: 12px;
+    position: relative; 
+    overflow: hidden; 
+    transition: transform 0.3s; 
+	background-size: cover;
+	background-position: center;
+}
+
+.step_create h2 {
+	font-size: 1.7rem;
+	font-weight: bold;
+    color: #fff;
+	text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.7);
+	z-index: 1;
+	border: 2px solid white;
+    padding: 0.4rem;
+    border-radius: 12px;
+    background-color: rgba(0, 0, 0, 0.5);
+	margin-top: 3.5rem;
+}
+
+.step_create:nth-child(1) {
+	border-color: #2594f6b2;
+	background-color: #2594f6b2;
+	background-image: url(../images/basic/bot-father.png); 
+}
+
+.step_create:nth-child(2) {
+	border-color: #25f680b2;
+	background-color: #25f680b2;
+	background-image: url(../images/basic/bot-register.png);
+}
+
+.step_create:nth-child(3) {
+	border-color: #9725f6de;
+	background-color: #9725f6de;
+	background-image: url(../images/basic/bot-settings.png);
+}
+
+.step_create::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); 
+    opacity: 0;
+    transition: opacity 0.3s; 
+}
+
+.step_create.unavailable {
+    filter: grayscale(100%);
+    pointer-events: none; 
+}
+
+
+.step_create.unavailable::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5); 
+    opacity: 0.7; 
+}
+
+
+.lock-icon {
+    position: absolute;
+    width: 2rem; 
+    height: 2rem;
+    background-image: url(../images/basic/lock.png);
+    background-size: contain; 
+    background-repeat: no-repeat; 
+    top: 20%; 
+    left: 50%; 
+    transform: translate(-50%, -50%); 
+}
+
+.step_create:hover::before {
+    opacity: 1; 
+}
+
+.step_create:hover {
+    transform: scale(1.05); 
+}

@@ -1,0 +1,60 @@
+.toggle-button-wheel.active {
+    background-color: #0056b3; 
+}
+
+.toggle-button-wheel.inactive {
+	background-color: #343a40;
+}
+
+.toggle-button-wheel:active {
+    transform: translateY(0); 
+}
+
+.display_schedules {
+	margin: 1rem 0;
+}
+
+.radio-buttons {
+    display: flex;
+    justify-content: space-between;
+	flex-direction: column;
+    margin-top: 0.6rem;
+}
+
+.radio-button {
+    flex: 1;
+    margin: 0.2rem; 
+}
+
+.radio-button input {
+    display: none; 
+}
+
+.radio-button label {
+    display: flex; 
+    align-items: center; 
+    justify-content: center;
+    background-color: #f8f9fa;
+	color: #00000094;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    padding: 0.7rem;
+    text-align: center;
+	white-space: nowrap;
+	overflow: hidden; 
+    text-overflow: ellipsis;
+    cursor: pointer;
+    transition: background-color 0.3s, border-color 0.3s;
+    height: 3rem; 
+    line-height: 3rem; 
+}
+
+.radio-button input:checked + label {
+    background-color: #007bff;
+    color: #fff;
+    border-color: #007bff;
+}
+
+#wheel_mode_free_container, #price_spin_container {
+	display: none;
+}

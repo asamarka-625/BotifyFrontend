@@ -1,0 +1,102 @@
+<header>
+	<div class="heading">
+		<div class="heading_links">
+			<div class="background-header-icon">
+				<a href="/{{ shop_code }}/shop">
+					<i class="fa-solid fa-shop"></i>
+				</a>
+			</div>
+			{% if wheel_mode %}
+			<div class="background-header-icon">
+				<a href="/{{ shop_code }}/wheel">
+					<i class="fa-solid fa-dice"></i>
+				</a>
+			</div>
+			{% endif %}
+		</div>
+		<ul>
+			<li>
+				<div class="background-header-icon">
+					<a href="/{{ shop_code }}/profile">
+						<img src="" id="avatar_user"/>
+					</a>
+				</div>
+			</li>
+			<li>
+				<div class="background-header-icon">
+					<a href="/{{ shop_code }}/points">
+						{{ currency | safe }}
+					</a>
+					<span id="points_id">{{ points }}</span>
+				</div>
+			</li>
+			<li>
+				<div class="background-header-icon">
+					<button onclick="CreateBasket()">
+						<div>
+							<div class="circle">
+								<span id="count_basket"></span>
+							</div>
+							<i class="fas fa-shopping-cart"></i>
+						</div>
+					</button>
+				</div>
+			</li>
+		</ul>
+	</div>
+</header>
+
+<div class="top_button_scroll" id="scroll_top">
+	<i class="fa-solid fa-chevron-up"></i>
+</div>
+
+<div class="infoBlock">
+	<div class="locationIsCloseInfo" id="locationWork" data-work="true" data-work-time="12:00">
+		<img class="moon_img" src="/static/images/basic/sun.png" alt="moon" /> 
+		<span class="moon_title">Сейчас мы открыты</span>
+		<span class="moon_message" id="end_work" >Закроемся в 23:00</span>
+
+		{#
+		<img class="moon_img" src="/static/images/basic/moon.png" alt="moon" />
+		<span class="moon_title">Сейчас мы закрыты</span>
+
+		{% if work[1] %}
+		<span class="moon_message">Откроемся {{ work[2] }} в {{ work[1] }}</span>
+		{% endif %}
+		{% endif %}
+		#}
+	</div>
+	<div class="wrapper_mod" id="pickup_mode" data-pickup="{{ address }}" data-map="{{ map }}">
+		<div class="SwitcherContainer">
+			<div class="Switcher">
+				<button class="button_switcher" id="delivery" onclick="SelectButtonSwitcher(event)">
+					Доставка
+				</button>
+				<button class="button_switcher" id="pickup" onclick="SelectButtonSwitcher(event)">
+					С собой
+				</button>
+				<div class="yellowBubble">
+				</div>
+			</div>
+			<div class="addressView">
+				<button class="addressViewButton">
+					<div class="addressContent">
+					</div>
+				</button>
+			</div>
+		</div>
+	</div>
+	<div class="bonusInfo">
+		<div class="bonusInfoContent">
+			<div class="emojiWrapper">
+				<img class="emojiIcon" src="/static/images/basic/wavingHand.png">
+			</div>
+			{# {% if int(first_discount) > 0 %} #}
+			<p class="titleWrapper">Скидка {{ first_discount }}% на первую покупку</p>
+			{# {% else %}
+			<p class="titleWrapper" id="greetings_user">Добро пожаловать</p>
+			{% endif %} #}
+			<a href="https://t.me/{{ telegram_chanel_username }}" class="bonusButton">Наш канал</a>
+		</div>
+	</div>
+</div>

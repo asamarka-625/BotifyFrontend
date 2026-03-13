@@ -1,0 +1,119 @@
+<header>
+	<div class="heading">
+		<div class="heading_links">
+			<div class="background-header-icon">
+				<a href="/{{ bot_code }}/shop" id="shop_link">
+					<i class="fa-solid fa-shop"></i>
+				</a>
+			</div>
+			{% if wheel_mode %}
+			<div class="background-header-icon">
+				<a href="/{{ bot_code }}/wheel">
+					<i class="fa-solid fa-dice"></i>
+				</a>
+			</div>
+			{% endif %}
+		</div>
+		<ul>
+			<li>
+				<div class="background-header-icon">
+					<a href="/{{ bot_code }}/profile">
+						<img src="" id="avatar_user"/>
+					</a>
+				</div>
+			</li>
+			<li>
+				<div class="background-header-icon">
+					<a href="/{{ bot_code }}/points">
+						{{ currency | safe }}
+					</a>
+					<span id="points_id">{{ points }}</span>
+				</div>
+			</li>
+			<li>
+				<div class="background-header-icon">
+					<a href="/{{ bot_code }}/basket">
+						<div>
+							<div class="circle">
+								<span id="count_basket"></span>
+							</div>
+							<i class="fas fa-shopping-cart"></i>
+						</div>
+					</a>
+				</div>
+			</li>
+		</ul>
+	</div>
+</header>
+
+<div id="sidebar" class="sidebar_category">
+	<div class="sidebar_category_top">
+		<button class="closebtn_category" id="closeBtn"><i class="fa-solid fa-xmark"></i></button>
+		<h2>Каталог</h2>
+	</div>
+	<ul class="category_menu" id="category_menu_id">
+	</ul>
+</div>
+	
+<div class="top_button_scroll" id="scroll_top">
+	<i class="fa-solid fa-chevron-up"></i>
+</div>
+
+<div class="infoBlock">
+	<div class="locationIsCloseInfo" id="locationWork" data-work="{{ work[0] }}" data-work-time="{{ work[1] }}">
+		{% if work[0] %}
+		<img class="moon_img" src="/static/images/basic/sun.png" alt="moon" /> 
+		<span class="moon_title">Сейчас мы открыты</span>
+		<span class="moon_message" id="end_work" >Закроемся в {{ work[1] }}</span>
+		{% else %}
+		<img class="moon_img" src="/static/images/basic/moon.png" alt="moon" /> 
+		<span class="moon_title">Сейчас мы закрыты</span>
+		{% if work[1] %}
+		<span class="moon_message">Откроемся {{ work[2] }} в {{ work[1] }}</span>
+		{% endif %}
+		{% endif %}
+	</div>
+	
+	<div class="bonusInfo">
+		<div class="bonusInfoContent">
+			<div class="emojiWrapper">
+				<img class="emojiIcon" src="/static/images/basic/wavingHand.png">
+			</div>
+			{% if first_discount > 0 %}
+			<p class="titleWrapper">Скидка {{ first_discount }}% на первую покупку</p>
+			{% else %}
+			<p class="titleWrapper" id="greetings_user">Добро пожаловать</p>
+			{% endif %}
+			<a href="https://t.me/{{ tg_chanel }}" class="bonusButton">Наш канал</a>
+		</div>
+	</div>
+</div>
+
+<section class="_itemsListContainer_sale _listWrapper_sale">
+</section>
+
+<div class="menu__mainContainer">
+	<div class="menu__grid">
+		<a class="menu__card menu__card_grey menu__card_market navlink" href="/{{ bot_code }}/shop">
+			<div class="menu__marketContent">
+				<h3 class="menu__cardTitle">Маркет</h3>
+			</div>
+		</a>
+		<a class="menu__card menu__card_grey menu__card_basket navlink" href="/{{ bot_code }}/basket">
+			<div class="menu__basketContent">
+				<h3 class="menu__cardTitle">Корзина</h3>
+				<h3 class="menu__cardText menu__cardText_basket">Корзина с вашими товарами</h3>
+			</div>
+		</a>
+		{% if wheel_mode %}
+		<a class="menu__card menu__card_blue menu__card_wheel navlink" href="/{{ bot_code }}/wheel">
+			<div class="menu__wheelContent">
+				<h3 class="menu__cardTitle">Колесо Фортуны</h3>
+				<h3 class="menu__cardText menu__cardText_light">
+					Крути колесо и получай баллы
+				</h3>
+			</div>
+		</a>
+		{% endif %}
+	</div>
+</div>

@@ -1,0 +1,34 @@
+.avatar {
+    vertical-align: middle;
+    width: 50vw;
+    height: 50vw;
+    border-radius: 50%;
+}
+
+.info {
+	padding-top: 1rem;
+	margin-bottom: 2rem;
+}
+
+.info table {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  border: 2px ridge var(--primary_color);
+  font-size: 1rem;
+}
+
+.info th {
+	width: 20vw;
+	color: #fefcff;
+	padding: 0.7rem;
+}
+
+.info td {
+	color: var(--primary_color);
+	padding: 0.7rem;
+}
+
+.info tbody tr:nth-child(odd) {
+	background-color: rgba(0, 0, 0, 0.5);
+}

@@ -1,0 +1,44 @@
+.form-setting {
+	display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+	margin-bottom: 1.5rem;
+}
+
+.form-setting i {
+	font-size: 1.2rem;
+	display: flex;
+	flex-direction: column;
+	gap: 0.3rem;
+}
+
+.form-setting i p {
+	font-size: 1rem;
+}
+
+.form-setting p {
+	margin: 0;
+	font-size: 0.9rem;
+}
+
+.setting_name {
+	display: flex;
+    font-weight: bold;
+}
+
+.setting_value {
+	text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.check-setting {
+	color: #34C924;
+	margin-right: 0.5rem;
+}
+
+.rewrite-setting {
+	color: #fff;
+	margin-left: auto;
+}

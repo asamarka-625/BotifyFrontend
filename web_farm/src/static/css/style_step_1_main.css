@@ -1,0 +1,88 @@
+.body_step1 {
+    display: flex;
+	flex-direction: column;
+    justify-content: center;
+    align-items: center;
+	margin-top: 1.5rem;
+}
+
+.body_step1 .border-frame:not(label .border-frame) {
+	padding: 1rem 0.7rem;
+}
+
+.tariff_selection {
+    text-align: center;
+	color: #fff;
+	margin-bottom: 1.5rem;
+}
+
+.tariff_selection h2 {
+    color: #0078D4;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.tariff_card h3 {
+    font-size: 1.6rem; 
+    margin-bottom: 0.5rem; 
+    font-weight: 600; 
+}
+
+.tariff_card p {
+    color: #bdb9b9;
+    font-size: 1rem; 
+    margin: 0.5rem 0; 
+}
+	
+.tariff_cards {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 1.5rem;
+}
+
+.tariff_card {
+	background: #000;
+    border: 2px solid transparent; 
+    border-radius: 12px; 
+    padding: 2rem; 
+    width: 75%; 
+    transition: border-color 0.3s, transform 0.3s, box-shadow 0.3s; 
+    cursor: pointer; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); 
+    position: relative;
+    overflow: hidden; 
+}
+
+#tariff1 h3, #tariff1 .price {
+	background: linear-gradient(90deg, #1b86a0,#0099cf,#1fd13a,#24f089); 
+	-webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+#tariff2 h3, #tariff2 .price {
+    background: linear-gradient(140deg, #77bb41,#a2d759,#c6da65,#fff200); 
+	-webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+#tariff3 h3, #tariff3 .price {
+    background: linear-gradient(90deg, #d645d6,#902cb8,#730099);
+	-webkit-background-clip: text; 
+    -webkit-text-fill-color: transparent;
+}
+
+.tariff_card.selected {
+    border-color: #0078D4; 
+    box-shadow: 0 8px 30px rgba(0, 120, 212, 0.5); 
+}
+
+.tariff_card .price_text {
+    font-size: 1.4rem;
+    font-weight: bold; 
+    margin-top: 1rem; 
+}
+
+#channels_settings .recommended_title {
+	margin-top: 1rem;
+}

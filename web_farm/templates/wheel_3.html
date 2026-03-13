@@ -1,0 +1,25 @@
+{% extends "base_3.html" %}
+
+{% block content %}
+	<div class="content">
+	    <div class="center">
+	        <div class="wheel-of-fortune">
+				<div class="wheel-of-fortune__container">
+					<img src="/static/images/basic/wheel.svg" alt="wheel" />
+				</div>
+				<div class="wheel-of-fortune__arrow">
+					<img src="/static/images/basic/cursor.svg" alt="cursor" />
+				</div>
+			</div>
+		</div>
+		<div class="bottom_wheel">
+		    <div>
+				<button class="button_wheel" id="button_wheel" data-spin="{{ spin }}">{% if spin == 0 %}Бесплатно{% else %}{{spin}} Баллов{% endif %}</button>
+			</div>
+			<div id="free_spin_text">
+				<p>Беспатный прокрут будет доступен через: </p>
+				<p id="time_spin" data-time="{{ time }}"></p>
+			</div>
+		</div>
+	</div>
+{% endblock %}

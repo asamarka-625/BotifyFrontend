@@ -1,0 +1,59 @@
+{% extends "base_3.html" %}
+
+{% block content %}
+	<div class="content">
+	    <div class="center">
+            <div class="container">
+                <div class="profile">
+					<img src="" id="big_avatar_user" alt="Avatar" class="avatar">
+					<div class="info">
+						<table class="align-middle">
+							<tbody>
+								<tr>
+									<th>Имя</th>
+									<td></td>
+									<td id="name_user"></td>
+								</tr>
+								<tr>
+									<th>User name</th>
+									<td></td>
+									<td>{{ user_name }}</td>
+								</tr>
+								<tr>
+									<th>ID</th>
+									<td></td>
+									<td>{{ telegram_id }}</td>
+								</tr>
+								<tr>
+									<th>Баллы</th>
+									<td></td>
+									<td>{{ points }}</td>
+								</tr>
+								<tr>
+									<th>Приглашено друзей в бота</th>
+									<td></td>
+									<td>{{ invite_friends }}</td>
+								</tr>
+								<tr>
+									<th>Приглашено друзей в чат</th>
+									<td></td>
+									<td>{{ invite_friends_chat}}</td>
+								</tr>
+								<tr>
+									<th>Количество покупок</th>
+									<td></td>
+									<td>{{ count_buy }}</td>
+								</tr>
+								<tr>
+									<th>Баллы, полученные за приглашения</th>
+									<td></td>
+									<td>{{ points_for_friends }}</td>
+								</tr>
+							</tbody>
+						</table>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+{% endblock %}

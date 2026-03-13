@@ -1,0 +1,32 @@
+{% extends "base_1.html" %}
+
+{% block content %}
+	<div class="content">
+	    <div class="center">
+	        <div class="container">
+                <div class="get_points">
+					<h2>Как получить баллы?</h2>
+					{% if cashback != 0 %}
+					<h2 class="border-frame">Кэшбэк за покупки</h2>
+					{% endif %}
+					{% if referal %}
+					<div class="border-frame">
+						<p>Приглашая друзей в бота по вашей реферальной ссылке:</p>
+						<a href="https://{{ referal }}" id="link_copy">Ссылка: https://{{ referal }}</a>
+						<button id="copyButton">Скопировать</button>
+					</div>
+				    {% endif %}
+					{% if chat %}
+					<div class="border-frame">
+						<p>Приглашая друзей в наш тгк</p>
+						<a href="https://t.me/{{ chat }}">Ссылка: {{ chat }}</a>
+					</div>
+					{% endif %}
+					{% if wheel_mode %}
+					<h2 class="border-frame">Получать баллы, играя в колесо фортуны</h2>
+					{% endif %}
+				</div>
+			</div>
+		</div>
+	</div>
+{% endblock %}

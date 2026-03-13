@@ -1,0 +1,50 @@
+@media (min-width: 1440px) {
+  .wide\:text-3xl {
+	font-size: 1.875rem;
+	line-height: 2.25rem;
+  }
+  .wide\:max-w-6xl {
+	max-width: 72rem;
+  }
+  .wide\:px-12 {
+	padding-left: 3rem;
+	padding-right: 3rem;
+  }
+  .wide\:py-4 {
+	padding-top: 1rem;
+	padding-bottom: 1rem;
+  }
+  .wide\:mt-12 {
+	margin-top: 3rem;
+  }
+  .wide\:grid-cols-2 {
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .wide\:gap-12 {
+	gap: 3rem;
+  }
+}
+.sidebar {
+  transform: translateX(-100%);
+  transition: transform 0.3s ease-in-out;
+}
+.sidebar.open {
+  transform: translateX(0);
+}
+.overlay {
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+.overlay.open {
+  opacity: 1;
+  visibility: visible;
+}
+.menu-button {
+	padding: 0.75rem;
+	margin-left: -0.5rem;
+}
+.menu-icon {
+	width: 2.2rem;
+	height: 2.2rem;
+}

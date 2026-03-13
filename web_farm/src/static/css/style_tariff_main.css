@@ -1,0 +1,63 @@
+.body_tariff .tariff_card {
+	width: 100%;
+}
+
+.tariff_card ul {
+	padding: 0;
+	margin-bottom: 2rem;
+}
+
+.tariff_card li {
+	color: #bdb9b9;
+	border-bottom: 1px solid rgba(138,148,167,0.24);
+	padding: 0.5rem 0;
+}
+
+.tariff_card .fa-check {
+	color: #34C924;
+}
+
+.tariff_card .fa-xmark {
+	color: #ff0000;
+}
+
+.tariff_card .fa-triangle-exclamation {
+	color: #ffc107;
+}
+
+.profit_text {
+	font-size: 1.1rem !important;
+	font-weight: bold;
+	margin: 1rem 0 !important;
+}
+
+.body_tariff {
+	display: flex;
+	flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.button-select-tariff {
+	display: block;
+	color: #262424;
+	padding: 0.7rem;
+    border-radius: 5px;
+	font-weight: bold;
+}
+
+.tariff_card:nth-child(1) .button-select-tariff {
+	background: #bdb9b9;
+}
+
+.tariff_card:nth-child(2) .button-select-tariff {
+	background: linear-gradient(90deg, #1b86a0,#0099cf,#1fd13a,#24f089);
+}
+
+.tariff_card:nth-child(3) .button-select-tariff {
+	background: linear-gradient(140deg, #77bb41,#a2d759,#c6da65,#fff200);
+}
+
+.tariff_card:nth-child(4) .button-select-tariff {
+	background: linear-gradient(90deg, #d645d6,#902cb8,#730099);
+}

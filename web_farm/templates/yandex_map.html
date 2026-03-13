@@ -1,0 +1,63 @@
+<div class="modalStackOverlayMap" id="OverlayMap">
+	<div class="backdropMap"></div>
+	<div class="modalWrapperMap">
+		<div class="modalContainerMap">
+			<div class="wrapperMap">
+				<article class="mapContainer">
+					<script type="text/javascript" charset="utf-8" async src="{{ link_map }}&amp;width=100%&amp;height=100%&amp;lang=ru_RU&amp;scroll=true"></script>
+				</article>
+				<article class="content_map modalContentMap">
+					<div class="wrapper_mod">
+						<div class="SwitcherContainer">
+							<div class="Switcher">
+								<button class="button_switcher" id="delivery" onclick="SelectButtonSwitcher(event)">
+									Доставка
+								</button>
+								<button class="button_switcher" id="pickup" onclick="SelectButtonSwitcher(event)">
+									С собой
+								</button>
+								<div class="yellowBubble">
+								</div>
+							</div>
+						</div>
+					</div>
+					<h2 class="title_address" id="titleAddressMap"></h2>
+					<div class="formWrapperAddress">
+						<div class="formAddress" id="formPickupAddress">
+							<label class="containerAddress fullAddressInput" style="width: 80%; margin: auto;">
+								<input type="text" name="fullAddress" id="addressPickupInput" readonly>
+							</label>
+						</div>
+						<div class="formAddress" id="formDeliveryAddress">
+							<fieldset class="inputsWrapperAddress">
+								<label class="containerAddress fullAddressInput">
+									<input required placeholder="Улица, дом" autocomplete="off" type="text" value="" name="fullAddress" id="addressAddressMap" oninput="SaveAddressButton(event, 'address')">
+									<span class="input__label_address">Улица, дом</span>
+								</label>
+								<label class="containerAddress officeInput">
+									<input placeholder="Кв./Офис" min="1" autocomplete="off" type="number" value="" name="office" id="officeAddressMap" oninput="SaveAddressButton(event, 'office')">
+									<span class="input__label_address">Кв./Офис</span>
+								</label>
+								<label class="containerAddress floorInput">
+									<input placeholder="Этаж" autocomplete="off" type="number" value="" name="floor" id="floorAddressMap" oninput="SaveAddressButton(event, 'floor')">
+									<span class="input__label_address">Этаж</span>
+								</label>
+								<label class="containerAddress entranceInput">
+									<input placeholder="Подъезд" min="1" autocomplete="off" type="number" value="" name="entrance" id="entranceAddressMap" oninput="SaveAddressButton(event, 'entrance')">
+									<span class="input__label_address">Подъезд</span>
+								</label>
+									<label class="containerAddress commentInput">
+									<input placeholder="Комментарий к адресу" maxlength="300" autocomplete="off" type="text" value="" name="comment" id="commentAddressMap" oninput="SaveAddressButton(event, 'comment')">
+									<span class="input__label_address">Комментарий к адресу</span>
+								</label>
+							</fieldset>
+						</div>
+						<div class="buttonWrapperAddress">
+							<button class="button_address" id="buttonAddressMap" onclick="UpdateOverlayMap(false)"></button>
+						</div>
+					</div>
+				</article>
+			</div>
+		</div>
+	</div>
+</div>

@@ -1,0 +1,110 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "title": "категория-1"
+    },
+    {
+      "id": 2,
+      "title": "категория-2"
+    }
+  ],
+
+
+
+
+  "subcategories": [
+    {
+      "id": 1,
+      "title": "подкатегория-1",
+      "category_id": 1
+    },
+    {
+      "id": 2,
+      "title": "подкатегория-2",
+      "category_id": 2
+    },
+    {
+      "id": 3,
+      "title": "подкатегория-3",
+      "category_id": 2
+    }
+  ],
+
+
+
+  "goods": [
+    {
+      "id": 1,
+      "subcategory_id": 1,
+      "title": "товар-1",
+      "description": "описание-2",
+      "image": "good_1",
+      "price": 1000,
+      "sale": 0,
+      "new": false,
+      "count": 3,
+      "infinity": false
+    },
+    {
+      "id": 2,
+      "subcategory_id": 1,
+      "title": "товар-2",
+      "description": "описание-2",
+      "image": "good_2",
+      "price": 560,
+      "sale": 5,
+      "new": true,
+      "count": 1,
+      "infinity": false
+    },
+    {
+      "id": 3,
+      "subcategory_id": 2,
+      "title": "товар-3",
+      "description": "описание-3",
+      "image": "good_3",
+      "price": 2999,
+      "sale": 0,
+      "new": true,
+      "count": 7,
+      "infinity": false
+    },
+    {
+      "id": 4,
+      "subcategory_id": 2,
+      "title": "товар-4",
+      "description": "описание-4",
+      "image": "good_1",
+      "price": 678,
+      "sale": 0,
+      "new": false,
+      "count": 1,
+      "infinity": false
+    },
+    {
+      "id": 5,
+      "subcategory_id": 3,
+      "title": "товар-5",
+      "description": "описание-5",
+      "image": "good_2",
+      "price": 10000,
+      "sale": 13,
+      "new": true,
+      "count": 2,
+      "infinity": false
+    },
+    {
+      "id": 6,
+      "subcategory_id": 3,
+      "title": "товар-6",
+      "description": "описание-6",
+      "image": "good_3",
+      "price": 1245,
+      "sale": 0,
+      "new": true,
+      "count": 6,
+      "infinity": true
+    }
+  ]
+}

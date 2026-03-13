@@ -1,0 +1,1 @@
+from web_farm.main import app

@@ -1,0 +1,109 @@
+.bot-panel {
+    margin: 1.5rem 0.8rem;
+    padding: 1rem;
+    background-color: #000000a3;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.panel-title {
+    text-align: center;
+    margin-bottom: 1.6rem;
+    font-size: 1.6rem;
+    color: #007bff;
+}
+
+.bot-block {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0.7rem;
+	margin-bottom: 2rem;
+}
+
+.bot-card {
+	width: 100%;
+    display: flex;
+    align-items: center;
+	justify-content: center;
+    padding: 1rem;
+    border-radius: 10px;
+    color: white;
+    position: relative;
+    transition: background-color 0.3s, box-shadow 0.3s;
+	gap: 1rem;
+}
+
+.tariff0 {
+	background: #7e7e7e;
+}
+
+.tariff1 {
+	background: linear-gradient(90deg, #1b86a0,#0099cf,#1fd13a,#24f089);
+}
+
+.tariff2 {
+	background: linear-gradient(140deg, #77bb41,#a2d759,#c6da65,#fff200);
+}
+
+.tariff3 {
+	background: linear-gradient(90deg, #d645d6,#902cb8,#730099);
+}
+
+.bot-content {
+	display: flex;
+	align-items: start;
+	justify-content: center;
+	flex-direction: column;
+	text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.5);
+	gap: 0.2rem;
+	flex: 1;
+}
+
+.status-bot {
+	font-size: 0.9rem;
+}
+
+.status-icon {
+    font-size: 1.1rem; 
+}
+
+.bot-name {
+    font-size: 1.1rem; 
+    font-weight: bold;
+	text-align: left;
+}
+
+.settings-button {
+    color: #fff;
+    background-color: #000000a3;
+	border-radius: 5px;
+    padding: 0.7rem 1rem;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.status-icon {
+	border: 2px solid;
+	border-radius: 14px;
+	padding: 0.4rem;
+}
+
+.active .status-icon {
+    color: #28a745; 
+}
+
+.inactive .status-icon {
+    color: #dc3545; 
+}
+
+.working .status-icon {
+    color: #ffc107; 
+}
+
+.not_created .bot-card {
+    border-color: #6c757d;
+    background-color: #707070;
+}

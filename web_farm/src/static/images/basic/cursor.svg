@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_Слой_2" data-name="Слой_2" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 83.61 96.54">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="33.08" cy="19.22" fx="33.08" fy="19.22" r="150.68" gradientTransform="translate(90.07 6.47) rotate(90)" gradientUnits="userSpaceOnUse">
+      <stop offset=".81" stop-color="#ffca4f"/>
+      <stop offset=".85" stop-color="#fbc54a"/>
+      <stop offset=".89" stop-color="#f2b63e"/>
+      <stop offset=".93" stop-color="#e39e2b"/>
+      <stop offset=".98" stop-color="#ce7d0f"/>
+      <stop offset="1" stop-color="#c26b00"/>
+    </radialGradient>
+  </defs>
+  <g id="_Слой_1-2" data-name="Слой_1">
+    <polygon class="cls-1" points="0 48.27 83.61 96.54 83.61 0 0 48.27"/>
+  </g>
+</svg>
